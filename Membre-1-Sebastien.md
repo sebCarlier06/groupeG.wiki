@@ -1,18 +1,26 @@
 # Membre 1 — Sébastien
 
-**Rôle :** Chef de projet / DevOps
-**GitHub :** [@sebCarlier06](https://github.com/sebCarlier06)
+## Identité
+
+| Champ | Valeur |
+|-------|--------|
+| Prénom | Sébastien |
+| GitHub | [@sebCarlier06](https://github.com/sebCarlier06) |
+| Rôle | Chef de projet / Dev |
 
 ---
 
-## Ce que j'ai fait
+## Contributions techniques
 
-J'ai mis en place toute la partie Docker pour que les services (backend, frontend, Mosquitto, Nginx) tournent ensemble sans galère. J'ai aussi configuré le pipeline CI/CD sur GitHub Actions pour lancer les tests automatiquement à chaque push.
+J'ai mis en place toute la partie Docker pour que les services (backend, frontend, Mosquitto, Nginx) tournent ensemble. J'ai aussi configuré le pipeline CI/CD sur GitHub Actions pour lancer les tests automatiquement à chaque push.
 
-## Ce que j'ai eu du mal à faire
+## Notes et difficultés rencontrées
 
-> **À compléter**
+> **À compléter** — Décrivez les difficultés techniques rencontrées et comment elles ont été résolues.
 
-## Ressources que j'ai utilisées
+---
 
-> **À compléter**
+## Ressources utiles
+
+> **À compléter** — Liens vers la documentation, tutoriels ou outils utilisés dans votre partie.
+
