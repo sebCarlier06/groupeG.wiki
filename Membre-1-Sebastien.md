@@ -6,7 +6,7 @@
 |-------|--------|
 | Prénom | Sébastien |
 | GitHub | [@sebCarlier06](https://github.com/sebCarlier06) |
-| Rôle | Chef de projet / DevOps |
+| Rôle | Chef de projet / Dev |
 
 ---
 
