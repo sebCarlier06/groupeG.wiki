@@ -30,7 +30,7 @@ Bienvenue sur le wiki du projet **Chicken Road IoT**, réalisé par un groupe de
 |---|--------|------|
 | 1 | Sébastien | [Membre 1 — Sébastien](Membre-1-Sebastien) |
 | 2 | Diego Ducamp | [Membre 2 — Diego Ducamp](Membre-2-Diego.Ducamp) |
-| 3 | *(à compléter)* | [Membre 3](Membre-3) |
+| 3 | *(à compléter)* | [Membre 3 - Kylian](Membre-3-Kylian) |
 | 4 | *(à compléter)* | [Membre 4](Membre-4) |
 | 5 | *(à compléter)* | [Membre 5](Membre-5) |
 | 6 | *(à compléter)* | [Membre 6](Membre-6) |
