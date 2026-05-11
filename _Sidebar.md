@@ -16,7 +16,7 @@
 
 **Pages des membres**
 - [Sébastien (1)](Membre-1-Sebastien)
-- [Membre 2](Membre-2)
+- [Diego Ducamp (2)](Membre-2-Diego Ducamp)
 - [Membre 3](Membre-3)
 - [Membre 4](Membre-4)
 - [Membre 5](Membre-5)
