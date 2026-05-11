@@ -4,15 +4,15 @@
 
 | Champ | Valeur |
 |-------|--------|
-| Prénom | *(à compléter)* |
-| GitHub | *(à compléter)* |
-| Rôle | *(à compléter)* |
+| Prénom | Kylian |
+| GitHub | [kylianmv](https://github.com/kylianmv)|
+| Rôle | Admin |
 
 ---
 
 ## Rôle et responsabilités
 
-> **À compléter** — Décrivez votre rôle dans le projet et vos responsabilités principales.
+Je m'occupe des configurations des VMs dans l'infrastructure du projet 
 
 ---
 
