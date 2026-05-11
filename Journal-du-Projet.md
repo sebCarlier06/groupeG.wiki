@@ -6,7 +6,7 @@
 
 | # | Prénom / Pseudo | Rôle principal | Responsabilités |
 |---|----------------|---------------|-----------------|
-| 1 | Sébastien | Chef de projet / DevOps | Architecture Docker, CI/CD, intégration générale |
+| 1 | Sébastien | Chef de projet / DevOps | Architecture Docker, dev |
 | 2 | *(à compléter)* | *(à compléter)* | *(à compléter)* |
 | 3 | *(à compléter)* | *(à compléter)* | *(à compléter)* |
 | 4 | *(à compléter)* | *(à compléter)* | *(à compléter)* |
