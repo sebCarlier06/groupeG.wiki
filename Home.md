@@ -52,4 +52,3 @@ docker compose up --build
 Application : `http://localhost:8080`  
 Swagger API : `http://localhost:8080/api/docs`
 
-<img width="867" height="631" alt="image" src="https://github.com/user-attachments/assets/5a4dba5d-8c6c-420f-84b0-12d0e8cfd701" />
