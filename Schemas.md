@@ -8,12 +8,7 @@ Cette page regroupe l'ensemble des schémas techniques du projet. Chaque section
 
 ### Schéma réseau
 
-> **À compléter** — Insérez ici le schéma réseau (export PNG/SVG depuis draw.io ou équivalent).
->
-> Exemple : `![Schéma réseau](images/schema-reseau.png)`
-
-*(Schéma réseau à ajouter)*
-
+<img width="867" height="631" alt="image" src="https://github.com/user-attachments/assets/5a4dba5d-8c6c-420f-84b0-12d0e8cfd701" />
 ### Description
 
 > **À compléter** — Décrivez ici la topologie réseau du projet : quels équipements sont connectés, comment ils communiquent, et quels protocoles sont utilisés.
