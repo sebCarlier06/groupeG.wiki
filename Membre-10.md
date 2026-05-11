@@ -1,18 +1,37 @@
 # Membre 10
 
-**Rôle :** *(à compléter)*
-**GitHub :** *(à compléter)*
+## Identité
+
+| Champ | Valeur |
+|-------|--------|
+| Prénom | *(à compléter)* |
+| GitHub | *(à compléter)* |
+| Rôle | *(à compléter)* |
 
 ---
 
-## Ce que j'ai fait
+## Rôle et responsabilités
 
-> **À compléter**
+> **À compléter** — Décrivez votre rôle dans le projet et vos responsabilités principales.
 
-## Ce que j'ai eu du mal à faire
+---
 
-> **À compléter**
+## Contributions techniques
 
-## Ressources que j'ai utilisées
+> **À compléter** — Listez les fichiers, modules ou fonctionnalités dont vous étiez responsable.
 
-> **À compléter**
+### *(Titre de votre partie)*
+
+> Description de ce que vous avez développé ou configuré.
+
+---
+
+## Notes et difficultés rencontrées
+
+> **À compléter** — Décrivez les difficultés techniques rencontrées et comment elles ont été résolues.
+
+---
+
+## Ressources utiles
+
+> **À compléter** — Liens vers la documentation, tutoriels ou outils utilisés dans votre partie.
