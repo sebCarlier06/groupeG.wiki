@@ -9,7 +9,7 @@
 | 1 | Sébastien | Chef de projet / DevOps | Architecture Docker, dev |
 | 2 | *(à compléter)* | *(à compléter)* | *(à compléter)* |
 | 3 | *(à compléter)* | *(à compléter)* | *(à compléter)* |
-| 4 | *(à compléter)* | *(à compléter)* | *(à compléter)* |
+| 4 | Baptiste Grolaux | ?? | config réseau |
 | 5 | *(à compléter)* | *(à compléter)* | *(à compléter)* |
 | 6 | *(à compléter)* | *(à compléter)* | *(à compléter)* |
 | 7 | *(à compléter)* | *(à compléter)* | *(à compléter)* |
