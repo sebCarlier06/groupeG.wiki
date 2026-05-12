@@ -4,21 +4,21 @@
 
 | Champ | Valeur |
 |-------|--------|
-| Prénom | *(Gaylor)* |
-| GitHub | *(à compléter)* |
-| Rôle | *(à compléter)* |
+| Prénom | *Gaylor* |
+| GitHub | *Zarkrun* |
+| Rôle | *électronique/réseau* |
 
 ---
 
 ## Rôle et responsabilités
 
-> **À compléter** — Décrivez votre rôle dans le projet et vos responsabilités principales.
+> Je 
 
 ---
 
 ## Contributions techniques
 
-> **À compléter** — Listez les fichiers, modules ou fonctionnalités dont vous étiez responsable.
+> J'ai aidé dans le troubleshooting du réseau quand on rencontrait des problèmes et je me suis renseigné sur différentes partie 
 
 ### *(Titre de votre partie)*
 
