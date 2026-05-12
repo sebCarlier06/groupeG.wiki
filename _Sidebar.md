@@ -23,7 +23,7 @@
 - [Kylian (3)](Membre-3-Kylian)
 - [Baptiste (4)](Membre-4)
 - [Denis (5)](Membre-5)
-- [Membre 6](Membre-6)
+- [Gaylor LAMAND (6)](Membre-6)
 - [Membre 7](Membre-7)
 - [Membre 8](Membre-8)
 - [Membre 9](Membre-9)
