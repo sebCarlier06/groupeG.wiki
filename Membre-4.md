@@ -6,32 +6,18 @@
 |-------|--------|
 | Prénom | *Baptiste* |
 | GitHub | *arcade2885* |
-| Rôle | *Reseau* |
+| Rôle | *Reseau / admin* |
 
 ---
 
 ## Rôle et responsabilités
 
-> **À compléter** — Décrivez votre rôle dans le projet et vos responsabilités principales.
+> config des switch et router
 
 ---
 
-## Contributions techniques
+### Configuration du réseau / admin
 
-> **À compléter** — Listez les fichiers, modules ou fonctionnalités dont vous étiez responsable.
-
-### *(Titre de votre partie)*
-
-> Description de ce que vous avez développé ou configuré.
+> configuration du switch layer 3 et router ainsi que aide pour la configuration du server et hyperviseur
 
 ---
-
-## Notes et difficultés rencontrées
-
-> **À compléter** — Décrivez les difficultés techniques rencontrées et comment elles ont été résolues.
-
----
-
-## Ressources utiles
-
-> **À compléter** — Liens vers la documentation, tutoriels ou outils utilisés dans votre partie.
