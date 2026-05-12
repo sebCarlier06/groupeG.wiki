@@ -4,9 +4,9 @@
 
 | Champ | Valeur |
 |-------|--------|
-| Prénom | *(à compléter)* |
-| GitHub | *(à compléter)* |
-| Rôle | *(à compléter)* |
+| Prénom | *Baptiste* |
+| GitHub | *arcade2885* |
+| Rôle | *Reseau* |
 
 ---
 
