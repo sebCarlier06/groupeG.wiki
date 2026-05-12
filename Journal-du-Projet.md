@@ -10,7 +10,7 @@
 | 2 | *(à compléter)* | *(à compléter)* | *(à compléter)* |
 | 3 | *(à compléter)* | *(à compléter)* | *(à compléter)* |
 | 4 | Baptiste Grolaux | ?? | config réseau |
-| 5 | *(à compléter)* | *(à compléter)* | *(à compléter)* |
+| 5 | Sabaceag Denis | Reseaux/Admin | Reseaux /Avancement global |
 | 6 | *(à compléter)* | *(à compléter)* | *(à compléter)* |
 | 7 | *(à compléter)* | *(à compléter)* | *(à compléter)* |
 | 8 | *(à compléter)* | *(à compléter)* | *(à compléter)* |
