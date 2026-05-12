@@ -4,7 +4,7 @@
 
 | Champ | Valeur |
 |-------|--------|
-| Prénom | *(à compléter)* |
+| Prénom | *(Gaylor)* |
 | GitHub | *(à compléter)* |
 | Rôle | *(à compléter)* |
 
