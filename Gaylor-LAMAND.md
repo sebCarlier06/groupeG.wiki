@@ -12,13 +12,13 @@
 
 ## Rôle et responsabilités
 
-> Je 
+Je 
 
 ---
 
 ## Contributions techniques
 
-> J'ai aidé dans le troubleshooting du réseau quand on rencontrait des problèmes et je me suis renseigné sur différentes partie 
+J'ai aidé dans le troubleshooting du réseau quand on rencontrait des problèmes et je me suis renseigné sur différentes partie 
 
 ### *(Titre de votre partie)*
 
