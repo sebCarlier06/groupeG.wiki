@@ -12,6 +12,9 @@
 **Schémas techniques**
 - [Schémas & Diagrammes](Schemas)
 
+**Configurations**
+- [Configurations](Configurations)
+
 ---
 
 **Pages des membres**
