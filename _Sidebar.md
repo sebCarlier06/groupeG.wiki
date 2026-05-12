@@ -19,7 +19,7 @@
 - [Diego Ducamp (2)](Membre-2-Diego.Ducamp)
 - [Kylian (3)](Membre-3-Kylian)
 - [Baptiste (4)](Membre-4)
-- [Membre 5](Membre-5)
+- [Denis (5)](Membre-5)
 - [Membre 6](Membre-6)
 - [Membre 7](Membre-7)
 - [Membre 8](Membre-8)
