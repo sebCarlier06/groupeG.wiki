@@ -4,9 +4,9 @@
 
 | Champ | Valeur |
 |-------|--------|
-| Prénom | *(à compléter)* |
+| William| *(à compléter)* |
 | GitHub | *(à compléter)* |
-| Rôle | *(à compléter)* |
+| dev et electronique | *(à compléter)* |
 
 ---
 
