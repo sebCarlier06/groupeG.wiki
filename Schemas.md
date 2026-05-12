@@ -12,7 +12,8 @@ Cette page regroupe l'ensemble des schémas techniques du projet. Chaque section
 
 ### Description
 
-> **À compléter** — Décrivez ici la topologie réseau du projet : quels équipements sont connectés, comment ils communiquent, et quels protocoles sont utilisés.
+> Le réseau contient : 1 routeur, 2 switchs layer 2, 1 switch layer 3, 2 serveurs et un access-point. Un des serveur est connecté directement au routeur tandis que l'autre est connecté à l'un des switch layer 2. Et l'access point est connecté directement au routeur et permet de connecter la raspberry au réseau via wi-fi.
+
 
 ### Plan d'adressage
 
@@ -32,11 +33,51 @@ Cette page regroupe l'ensemble des schémas techniques du projet. Chaque section
 
 ### Diagramme
 
-> **À compléter** — Insérez ici le diagramme de flux (séquence, flux de données, etc.).
->
-> Exemple : `![Diagramme des flux](images/flux-applicatifs.png)`
+> 
+```mermaid
+graph TD
+    %% Définition des styles
+    classDef hardware fill:#f96,stroke:#333,stroke-width:2px;
+    classDef server fill:#69f,stroke:#333,stroke-width:2px;
+    classDef network fill:#7c7,stroke:#333,stroke-width:2px;
+    classDef user fill:#f9f,stroke:#333,stroke-width:1px;
 
-*(Diagramme des flux à ajouter)*
+    subgraph Zone_WiFi [Zone Utilisateur - Réseau 10.0.40.x]
+        Pico[Raspberry Pi Pico W]:::hardware
+        React[Frontend React / Site Web]:::user
+    end
+
+    subgraph Infrastructure [Réseau de Distribution]
+        AP[Access Point AP-01]:::network
+        CSW[Core Switch CSW-01]:::network
+    end
+
+    subgraph Zone_Serveurs [Zone Serveurs - Réseau 10.0.20.x]
+        MQTT[Mosquitto Broker]:::server
+        Node[Backend Node.js]:::server
+        DB[(SQLite Database)]:::server
+    end
+
+    %% Flux Interaction Matériel -> Web
+    Pico -- "1. MQTT: game/button/press" --> AP
+    AP --> CSW
+    CSW --> MQTT
+    MQTT --> Node
+    Node -- "2. Socket.io: button_press" --> React
+
+    %% Flux Interaction Web -> Matériel
+    React -- "3. Socket.io: game_win/reset" --> Node
+    Node -- "4. MQTT: game/led/command" --> MQTT
+    MQTT --> CSW
+    CSW --> AP
+    AP -- "5. WiFi Signal" --> Pico
+    Pico -- "6. Action" --> LED[LEDs s'allument]:::hardware
+
+    %% Flux Données
+    React -. "Auth / Scores (JWT)" .-> Node
+    Node <--> DB
+```
+>
 
 ### Description
 
@@ -87,17 +128,69 @@ Cette page regroupe l'ensemble des schémas techniques du projet. Chaque section
 
 ### Schéma
 
-> **À compléter** — Insérez ici le schéma entité-relation (MCD/MLD) de la base SQLite.
->
-> Exemple : `![Schéma BDD](images/schema-bdd.png)`
-
-*(Schéma BDD à ajouter)*
+<img width="771" height="526" alt="schéma électronique projet transversal 2t" src="https://github.com/user-attachments/assets/893871f9-cb37-43eb-b059-695089e1a227" />
 
 ### Description
 
 > **À compléter** — Décrivez le modèle de données : tables, colonnes, clés étrangères et leur rôle métier.
 
-**Modèle actuel (SQLite) :**
+La base de données est gérée via SQLite et se compose de trois tables principales. Elle permet d'assurer la persistance des utilisateurs, le suivi de leurs performances et la traçabilité des interactions physiques.
+
+1. Table users (Utilisateurs)
+Cette table est le pilier de l'authentification. Elle permet d'identifier les joueurs de manière unique.
+
+Colonnes :
+
+id (INTEGER, PK, AI) : Identifiant unique de l'utilisateur.
+
+username (TEXT, UNIQUE) : Nom d'utilisateur choisi lors de l'inscription (utilisé pour le login et le classement).
+
+password_hash (TEXT) : Empreinte sécurisée du mot de passe (ne jamais stocker en clair).
+
+created_at (DATETIME) : Date de création du compte.
+
+Rôle métier : Elle permet de sécuriser l'accès au site web via le système de login et de lier chaque score à une identité réelle.
+
+2. Table scores (Performances)
+Cette table enregistre les résultats des parties de jeu. Elle est directement liée aux utilisateurs.
+
+Colonnes :
+
+id (INTEGER, PK, AI) : Identifiant unique du score.
+
+user_id (INTEGER, FK) : Référence l'identifiant de l'utilisateur dans la table users.
+
+score (INTEGER) : Score total obtenu durant la session.
+
+survived_lanes (INTEGER) : Indicateur de progression (nombre de niveaux ou de lignes franchies).
+
+created_at (DATETIME) : Date et heure auxquelles le score a été soumis.
+
+Clé Étrangère : user_id lie un score à un utilisateur.
+
+Rôle métier : Elle permet de générer le classement et de suivre l'évolution des performances des joueurs.
+
+3. Table button_events (Audit Matériel)
+C'est une table de log technique pour le matériel (Raspberry Pi Pico W).
+
+Colonnes :
+
+id (INTEGER, PK, AI) : Identifiant de l'événement.
+
+event_type (TEXT) : Type d'action détectée (ex: "press", "long_press").
+
+created_at (DATETIME) : Horodatage précis de l'action physique.
+
+Rôle métier : Elle sert à la traçabilité et au débogage. Elle permet de vérifier que les messages MQTT envoyés par le bouton sont bien reçus et traités par le backend, indépendamment de la logique de jeu.
+
+Résumé des relations et cardinalités
+Relation users - scores : Relation de type 1:N (Un-à-plusieurs).
+
+Un utilisateur peut avoir 0 ou plusieurs scores ( cardinalité 0,N ).
+
+Un score est obligatoirement lié à 1 et 1 seul utilisateur ( cardinalité 1,1 ).
+
+Table button_events : Table indépendante. Dans cette structure, les événements boutons ne sont pas liés à un user_id, ce qui permet d'enregistrer des interactions même si aucun utilisateur n'est connecté au site web au moment de l'appui physique.
 
 ```
 ┌─────────────────────────────┐
