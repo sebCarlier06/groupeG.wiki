@@ -33,55 +33,28 @@ Cette page regroupe l'ensemble des schémas techniques du projet. Chaque section
 
 ### Diagramme
 
-> 
-```mermaid
-graph TD
-    %% Définition des styles
-    classDef hardware fill:#f96,stroke:#333,stroke-width:2px;
-    classDef server fill:#69f,stroke:#333,stroke-width:2px;
-    classDef network fill:#7c7,stroke:#333,stroke-width:2px;
-    classDef user fill:#f9f,stroke:#333,stroke-width:1px;
+<img width="1800" height="800" alt="diagramme flux projet transversal 2t" src="https://github.com/user-attachments/assets/40147954-ef88-4658-a483-ca185cecd0b9" />
 
-    subgraph Zone_WiFi [Zone Utilisateur - Réseau 10.0.40.x]
-        Pico[Raspberry Pi Pico W]:::hardware
-        React[Frontend React / Site Web]:::user
-    end
-
-    subgraph Infrastructure [Réseau de Distribution]
-        AP[Access Point AP-01]:::network
-        CSW[Core Switch CSW-01]:::network
-    end
-
-    subgraph Zone_Serveurs [Zone Serveurs - Réseau 10.0.20.x]
-        MQTT[Mosquitto Broker]:::server
-        Node[Backend Node.js]:::server
-        DB[(SQLite Database)]:::server
-    end
-
-    %% Flux Interaction Matériel -> Web
-    Pico -- "1. MQTT: game/button/press" --> AP
-    AP --> CSW
-    CSW --> MQTT
-    MQTT --> Node
-    Node -- "2. Socket.io: button_press" --> React
-
-    %% Flux Interaction Web -> Matériel
-    React -- "3. Socket.io: game_win/reset" --> Node
-    Node -- "4. MQTT: game/led/command" --> MQTT
-    MQTT --> CSW
-    CSW --> AP
-    AP -- "5. WiFi Signal" --> Pico
-    Pico -- "6. Action" --> LED[LEDs s'allument]:::hardware
-
-    %% Flux Données
-    React -. "Auth / Scores (JWT)" .-> Node
-    Node <--> DB
-```
->
 
 ### Description
 
-> **À compléter** — Décrivez ici les échanges entre les différentes couches applicatives.
+Le système repose sur trois types principaux d’échanges réseau : MQTT pour l’IoT, Socket.io pour les communications temps réel entre le frontend et le backend, et HTTP pour l’authentification ainsi que la gestion des données.
+
+Dans la partie IoT, le Raspberry Pi Pico W envoie un message MQTT lorsqu’un bouton est pressé. Ce message, intitulé game/button/press, est transmis au broker Mosquitto. Celui-ci relaie ensuite l’information au backend Node.js. Le backend utilise cet événement pour déclencher la logique du jeu.
+
+Dans l’autre sens, le backend peut envoyer des commandes MQTT vers le Pico W via le broker Mosquitto. Ces commandes concernent l’état des LEDs, par exemple ON, OFF ou WIN. Le Pico W reçoit ces messages et agit directement sur le matériel en allumant ou en faisant clignoter les LEDs.
+
+Pour les échanges en temps réel avec l’interface utilisateur, le backend utilise Socket.io. Lorsqu’un bouton est pressé côté IoT, le backend envoie un événement button_press au frontend React. Cela permet de mettre à jour l’interface immédiatement sans rechargement de page.
+
+Le frontend peut également envoyer des événements vers le backend via Socket.io. Ces événements incluent game_over, game_win ou game_reset. Le backend utilise ces informations pour mettre à jour l’état du jeu et déclencher les actions nécessaires, notamment côté MQTT.
+
+Concernant la partie web classique, le frontend communique avec le backend via des requêtes HTTP. Pour l’authentification, il utilise des routes comme /api/auth/register ou /login. Le backend répond avec un token JWT qui est ensuite utilisé pour sécuriser les autres requêtes.
+
+Le frontend peut également envoyer les scores de jeu via une requête POST vers /api/game/score. Le backend vérifie le JWT, puis enregistre les données dans une base SQLite.
+
+Enfin, le frontend peut récupérer les scores via une requête GET sur /api/game/scores. Le backend interroge la base de données SQLite et renvoie les résultats au client.
+
+Dans l’ensemble, l’architecture combine MQTT pour les objets connectés, Socket.io pour le temps réel applicatif, et HTTP pour les opérations classiques de type API et stockage de données.
 
 **Flux principaux connus :**
 
