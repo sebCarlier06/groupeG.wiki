@@ -12,7 +12,7 @@ Cette page regroupe l'ensemble des schémas techniques du projet. Chaque section
 
 ### Description
 
-> Le réseau contient : 1 routeur, 2 switchs layer 2, 1 switch layer 3, 2 serveurs et un access-point. Un des serveur est connecté directement au routeur tandis que l'autre est connecté à l'un des switch layer 2. Et l'access point est connecté directement au routeur et permet de connecter la raspberry au réseau via wi-fi.
+Le réseau contient : 1 routeur, 2 switchs layer 2, 1 switch layer 3, 2 serveurs et un access-point. Un des serveur est connecté directement au routeur tandis que l'autre est connecté à l'un des switch layer 2. Et l'access point est connecté directement au routeur et permet de connecter la raspberry au réseau via wi-fi.
 
 
 ### Plan d'adressage
@@ -46,7 +46,7 @@ Dans l’autre sens, le backend peut envoyer des commandes MQTT vers le Pico W v
 
 Pour les échanges en temps réel avec l’interface utilisateur, le backend utilise Socket.io. Lorsqu’un bouton est pressé côté IoT, le backend envoie un événement button_press au frontend React. Cela permet de mettre à jour l’interface immédiatement sans rechargement de page.
 
-Le frontend peut également envoyer des événements vers le backend via Socket.io. Ces événements incluent game_over, game_win ou game_reset. Le backend utilise ces informations pour mettre à jour l’état du jeu et déclencher les actions nécessaires, notamment côté MQTT.
+Le frontend peut également envoyer des événements vers le backend via Socket.io. Le backend utilise ces informations pour mettre à jour l’état du jeu et déclencher les actions nécessaires, notamment côté MQTT.
 
 Concernant la partie web classique, le frontend communique avec le backend via des requêtes HTTP. Pour l’authentification, il utilise des routes comme /api/auth/register ou /login. Le backend répond avec un token JWT qui est ensuite utilisé pour sécuriser les autres requêtes.
 
@@ -105,54 +105,57 @@ Dans l’ensemble, l’architecture combine MQTT pour les objets connectés, Soc
 
 ### Description
 
-> **À compléter** — Décrivez le modèle de données : tables, colonnes, clés étrangères et leur rôle métier.
-
 La base de données est gérée via SQLite et se compose de trois tables principales. Elle permet d'assurer la persistance des utilisateurs, le suivi de leurs performances et la traçabilité des interactions physiques.
 
-1. Table users (Utilisateurs)
+**1. Table users**
+
 Cette table est le pilier de l'authentification. Elle permet d'identifier les joueurs de manière unique.
 
 Colonnes :
 
-id (INTEGER, PK, AI) : Identifiant unique de l'utilisateur.
+   - id (INTEGER, PK, AI) : Identifiant unique de l'utilisateur.
 
-username (TEXT, UNIQUE) : Nom d'utilisateur choisi lors de l'inscription (utilisé pour le login et le classement).
+   - username (TEXT, UNIQUE) : Nom d'utilisateur choisi lors de l'inscription (utilisé pour le login et le classement).
 
-password_hash (TEXT) : Empreinte sécurisée du mot de passe (ne jamais stocker en clair).
+   - password_hash (TEXT) : Empreinte sécurisée du mot de passe (ne jamais stocker en clair).
 
-created_at (DATETIME) : Date de création du compte.
+   - created_at (DATETIME) : Date de création du compte.
 
 Rôle métier : Elle permet de sécuriser l'accès au site web via le système de login et de lier chaque score à une identité réelle.
 
-2. Table scores (Performances)
+**2. Table scores**
+
 Cette table enregistre les résultats des parties de jeu. Elle est directement liée aux utilisateurs.
 
 Colonnes :
 
-id (INTEGER, PK, AI) : Identifiant unique du score.
+   - id (INTEGER, PK, AI) : Identifiant unique du score.
 
-user_id (INTEGER, FK) : Référence l'identifiant de l'utilisateur dans la table users.
+   - user_id (INTEGER, FK) : Référence l'identifiant de l'utilisateur dans la table users.
 
-score (INTEGER) : Score total obtenu durant la session.
+   - score (INTEGER) : Score total obtenu durant la session.
 
-survived_lanes (INTEGER) : Indicateur de progression (nombre de niveaux ou de lignes franchies).
+   - survived_lanes (INTEGER) : Indicateur de progression (nombre de niveaux ou de lignes franchies).
 
-created_at (DATETIME) : Date et heure auxquelles le score a été soumis.
+   - created_at (DATETIME) : Date et heure auxquelles le score a été soumis.
 
-Clé Étrangère : user_id lie un score à un utilisateur.
+Clé Étrangère : 
+
+   - user_id lie un score à un utilisateur.
 
 Rôle métier : Elle permet de générer le classement et de suivre l'évolution des performances des joueurs.
 
-3. Table button_events (Audit Matériel)
+**3. Table button_events**
+
 C'est une table de log technique pour le matériel (Raspberry Pi Pico W).
 
 Colonnes :
 
-id (INTEGER, PK, AI) : Identifiant de l'événement.
+   - id (INTEGER, PK, AI) : Identifiant de l'événement.
 
-event_type (TEXT) : Type d'action détectée (ex: "press", "long_press").
+   - event_type (TEXT) : Type d'action détectée (ex: "press", "long_press").
 
-created_at (DATETIME) : Horodatage précis de l'action physique.
+   - created_at (DATETIME) : Horodatage précis de l'action physique.
 
 Rôle métier : Elle sert à la traçabilité et au débogage. Elle permet de vérifier que les messages MQTT envoyés par le bouton sont bien reçus et traités par le backend, indépendamment de la logique de jeu.
 
