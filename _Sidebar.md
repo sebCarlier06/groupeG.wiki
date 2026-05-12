@@ -18,7 +18,7 @@
 - [Sébastien (1)](Membre-1-Sebastien)
 - [Diego Ducamp (2)](Membre-2-Diego.Ducamp)
 - [Kylian (3)](Membre-3-Kylian)
-- [Membre 4](Membre-4)
+- [Baptiste (4)](Membre-4)
 - [Membre 5](Membre-5)
 - [Membre 6](Membre-6)
 - [Membre 7](Membre-7)
