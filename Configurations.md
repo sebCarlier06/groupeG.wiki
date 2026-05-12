@@ -1,7 +1,7 @@
 # Configurations
 
 ## Routeur
-
+```
 Router#sh run
 
 hostname Router
@@ -47,9 +47,10 @@ ip route 0.0.0.0 0.0.0.0 10.100.0.254
 access-list 1 permit 10.0.1.0 0.0.0.255
 
 access-list 1 permit 10.0.20.0 0.0.0.255
+```
 
 ## SW-02
-
+```
 hostname SW-02
 
 vlan 10
@@ -118,10 +119,10 @@ interface FastEthernet0/9
 interface FastEthernet0/10
  switchport access vlan 30
  switchport mode access
-
+```
 
 ## SW-03
-
+```
 hostname SW-03
 
 interface FastEthernet0/1
@@ -160,11 +161,10 @@ interface FastEthernet0/9
 interface FastEthernet0/10
  switchport access vlan 20
  switchport mode access
-
-
+```
 
 ## CSW-01
-
+```
 interface GigabitEthernet1/0/1
  no switchport
  ip address 10.0.1.1 255.255.255.0
@@ -210,6 +210,6 @@ router rip
 ip classless
 ip route 0.0.0.0 0.0.0.0 10.0.1.254
 ip http server
-
+```
 
 ## Serveurs
