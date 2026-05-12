@@ -4,21 +4,21 @@
 
 | Champ | Valeur |
 |-------|--------|
-| Prénom | *(à compléter)* |
-| GitHub | *(à compléter)* |
-| Rôle | *(à compléter)* |
+| Prénom | Denis |
+| GitHub | SabaceagDe |
+| Rôle | Reseaux/Admin |
 
 ---
 
 ## Rôle et responsabilités
 
-> **À compléter** — Décrivez votre rôle dans le projet et vos responsabilités principales.
+Je m'occupe de Reseaux et son avancement , ainsi que verifier que les autres avancent sur leur taches .
 
 ---
 
 ## Contributions techniques
 
-> **À compléter** — Listez les fichiers, modules ou fonctionnalités dont vous étiez responsable.
+Certains configs ou parties des configurations sur le router et les switchs
 
 ### *(Titre de votre partie)*
 
