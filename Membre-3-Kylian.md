@@ -12,13 +12,13 @@
 
 ## Rôle et responsabilités
 
-Je m'occupe des configurations des VMs dans l'infrastructure du projet 
+Je m'occupe des configurations des VMs dans l'infrastructure du projet
 
 ---
 
 ## Contributions techniques
 
-> **À compléter** — Listez les fichiers, modules ou fonctionnalités dont vous étiez responsable.
+J'ai créé les configurations de base de ns-01, log-01, bh-01 et ntp-01
 
 ### *(Titre de votre partie)*
 
