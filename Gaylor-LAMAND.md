@@ -18,7 +18,8 @@ Je devais m'occuper principalement de la partie dev et électronique mais voyant
 
 ## Contributions techniques
 
-J'ai beaucoup aidé dans le troubleshooting du réseau quand on rencontrait des problèmes et sur l'implémentation du broker pour le rasbery pi et le backend
+J'ai beaucoup aidé dans le troubleshooting du réseau quand on rencontrait des problèmes
+J'ai configurer le code de connexion à l'accès point sur le rasbery 
 
 Configuration de la Nat
 
