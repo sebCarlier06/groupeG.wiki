@@ -4,34 +4,28 @@
 
 | Champ | Valeur |
 |-------|--------|
-| Prénom | *(à compléter)* |
-| GitHub | *(à compléter)* |
-| Rôle | *(à compléter)* |
+| Prénom | Denis |
+| GitHub | SabaceagDe |
+| Rôle | Reseaux/Responsable Avancement Taches |
 
 ---
 
 ## Rôle et responsabilités
 
-> **À compléter** — Décrivez votre rôle dans le projet et vos responsabilités principales.
+Mon rôle consiste à assurer le câblage et la configuration des switchs et du routeur, ainsi qu’à suivre l’avancement des tâches du projet afin de m’assurer qu’aucun élément ne soit oublié. Je veille également à coordonner et motiver l’équipe pour garantir le respect des objectifs et des délais.
 
 ---
 
 ## Contributions techniques
 
-> **À compléter** — Listez les fichiers, modules ou fonctionnalités dont vous étiez responsable.
+Une partie des configurations , comme router et une partie de CSW-01 , j'ai travaillé avec Baptiste sur les configurations ensemble.
 
-### *(Titre de votre partie)*
-
-> Description de ce que vous avez développé ou configuré.
-
----
 
 ## Notes et difficultés rencontrées
 
-> **À compléter** — Décrivez les difficultés techniques rencontrées et comment elles ont été résolues.
+
 
 ---
 
 ## Ressources utiles
 
-> **À compléter** — Liens vers la documentation, tutoriels ou outils utilisés dans votre partie.
