@@ -223,5 +223,3 @@ ip classless
 ip route 0.0.0.0 0.0.0.0 10.0.1.254
 ip http server
 ```
-
-## Serveurs
