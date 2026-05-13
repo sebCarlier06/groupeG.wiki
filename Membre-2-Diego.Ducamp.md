@@ -5,8 +5,8 @@
 | Champ | Valeur |
 |-------|--------|
 | Prénom | *Diego Ducamp* |
-| GitHub | *(à compléter)* |
-| Rôle | *(à compléter)* |
+| GitHub | *DiegoLito03* |
+| Rôle | *Dev / Elec* |
 
 ---
 
