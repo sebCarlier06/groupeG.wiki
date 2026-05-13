@@ -12,7 +12,8 @@
 
 ## Rôle et responsabilités
 
-> **DEV** — Décrivez votre rôle dans le projet et vos responsabilités principales.
+> **DEV** — Realistaion de toute la structure dev puis travaillé avec Sebastien sur tout le front back et comprehension du docker / MQTT .
+> **ELEC** — Test en local entre dev et le raspy avant de tout relier par reseaux docker . 
 
 ---
 
