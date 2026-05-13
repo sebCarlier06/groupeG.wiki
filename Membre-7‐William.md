@@ -12,13 +12,13 @@
 
 ## Rôle et responsabilités
 
-> Dans ce projet, je me suis occupé de la partie développement (HTML, CSS et JavaScript) pour le déploiement du site web de notre jeu, ainsi que de la partie électronique avec le montage et la configuration des composants sur le Raspberry Pi.
+Dans ce projet, je me suis occupé de la partie développement (HTML, CSS et JavaScript) pour le déploiement du site web de notre jeu, ainsi que de la partie électronique avec le montage et la configuration des composants sur le Raspberry Pi via la breadboard. J'ai egalement apporter ma contribution dans tout ce qui concerne le réseau avec l'aide de Denis et de Baptiste
 
 ## Contributions techniques
 
 > **À compléter** — Listez les fichiers, modules ou fonctionnalités dont vous étiez responsable.
 
-### *(Titre de votre partie)*
+### *(Chicken sp)*
 
 > Description de ce que vous avez développé ou configuré.
 
