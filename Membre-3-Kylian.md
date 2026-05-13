@@ -20,7 +20,7 @@ Je m'occupe des configurations des VMs dans l'infrastructure du projet
 
 Création des configurations de base de ns-01, log-01, bh-01 et ntp-01.
 
-Mise en place du serveur DHCP sur ns-01.
+Mise en place du serveur DHCP ainsi que le DNS sur ns-01.
 
 Mise en place du système de logs sur log-01 et déploiement sur ns-01 et ntp-01.
 
