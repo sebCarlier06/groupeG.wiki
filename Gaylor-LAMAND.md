@@ -12,7 +12,7 @@
 
 ## Rôle et responsabilités
 
-Je devais m'occuper principalement du la partie dev et électronique mais voyant que nous étions assez pour la partie dev, j'ai décidé de me pencher sur le réseau pour alléger la charge de travail de Denis
+Je devais m'occuper principalement de la partie dev et électronique mais voyant que nous étions assez pour la partie dev, j'ai décidé de me pencher sur le réseau pour alléger la charge de travail de Denis
 
 ---
 
