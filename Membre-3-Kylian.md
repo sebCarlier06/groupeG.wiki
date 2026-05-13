@@ -1,4 +1,4 @@
-# Membre 3
+# Membre 3 - Kylian
 
 ## Identité
 
@@ -18,13 +18,13 @@ Je m'occupe des configurations des VMs dans l'infrastructure du projet
 
 ## Contributions techniques
 
-J'ai créé les configurations de base de ns-01, log-01, bh-01 et ntp-01
+Création des configurations de base de ns-01, log-01, bh-01 et ntp-01.
 
-### *(Titre de votre partie)*
+Mise en place du serveur DHCP sur ns-01.
 
-> Description de ce que vous avez développé ou configuré.
+Mise en place du système de logs sur log-01 et déploiement sur ns-01 et ntp-01.
 
----
+Mise en place du système NTP sur ntp-01 et déploiement sur ns-01 et log-01.
 
 ## Notes et difficultés rencontrées
 
