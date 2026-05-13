@@ -22,9 +22,6 @@
 
 > **DEV** — Dossier Backend , Frontend , strucure node_modules et contributions au main .
 
-### *(Titre de votre partie)*
-
-> Description de ce que vous avez développé ou configuré.
 
 ---
 
