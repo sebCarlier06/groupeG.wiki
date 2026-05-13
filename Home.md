@@ -37,7 +37,7 @@ Bienvenue sur le wiki du projet **Chicken Road IoT**, réalisé par un groupe de
 | 7 | *(à compléter)* | [Membre 7](Membre-7) |
 | 8 | Sabaceag Denis | [Membre 8 - Sabaceag Denis](Membre-8) |
 | 9 | *(à compléter)* | [Membre 9](Membre-9) |
-| 10 | *(à compléter)* | [Membre 10](Membre-10) |
+| 10 | Lucas Schenkel | [Membre 10 - Lucas Schenkel](Membre-10) |
 
 ---
 
