@@ -1,6 +1,9 @@
 # Configurations
 
 ## Routeur
+
+Le routeur sert à relier le réseau à l’extérieur et à la connexion Internet. Il utilise NAT pour permettre à plusieurs réseaux internes de partager une seule adresse publique. Il utilise RIP pour le routage
+
 ```
 Router#sh run
 
@@ -50,6 +53,9 @@ access-list 1 permit 10.0.20.0 0.0.0.255
 ```
 
 ## SW-02
+
+Le switch permet la division du réseau en plusieurs vlans pour séparer les différentes types de trafic (production, serveurs...)
+
 ```
 hostname SW-02
 
@@ -122,6 +128,9 @@ interface FastEthernet0/10
 ```
 
 ## SW-03
+
+Le switch SW-03 a le même rôle que le switch SW-02
+
 ```
 hostname SW-03
 
@@ -164,6 +173,9 @@ interface FastEthernet0/10
 ```
 
 ## CSW-01
+
+Le switch CSW-01 sert au routage inter-vlan. Il a des interfaces VLAN qui permettent la communication entre les différents réseaux internes (VLAN 10, 20, 30 et 40). Il est également directement connecté au routeur et participe au routage via RIP
+
 ```
 interface GigabitEthernet1/0/1
  no switchport
