@@ -1,20 +1,18 @@
-# Membre 8
+# Membre 7- William
 
 ## Identité
 
 | Champ | Valeur |
 |-------|--------|
-| Prénom | *(à compléter)* |
-| GitHub | *(à compléter)* |
-| Rôle | *(à compléter)* |
+| Prénom | *William* |
+| GitHub | *bigwill9214* |
+| Rôle | *Electronique et Dev* |
 
 ---
 
 ## Rôle et responsabilités
 
-> **À compléter** — Décrivez votre rôle dans le projet et vos responsabilités principales.
-
----
+> Dans ce projet, je me suis occupé de la partie développement (HTML, CSS et JavaScript) pour le déploiement du site web de notre jeu, ainsi que de la partie électronique avec le montage et la configuration des composants sur le Raspberry Pi.
 
 ## Contributions techniques
 
