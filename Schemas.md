@@ -14,21 +14,6 @@ Cette page regroupe l'ensemble des schémas techniques du projet. Chaque section
 
 Le réseau contient : 1 routeur, 2 switchs layer 2, 1 switch layer 3, 2 serveurs et un access-point. Un des serveur est connecté directement au routeur tandis que l'autre est connecté à l'un des switch layer 2. Et l'access point est connecté directement au routeur et permet de connecter la raspberry au réseau via wi-fi.
 
-
-### Plan d'adressage
-
-> **À compléter** — Remplissez le tableau ci-dessous avec les adresses IP de chaque composant dans votre environnement de déploiement.
-
-| Équipement | Interface | Adresse IP | Masque | Rôle |
-|------------|-----------|-----------|--------|------|
-| Raspberry Pi Pico W | WiFi | *(à compléter)* | *(à compléter)* | Client MQTT IoT |
-| Serveur (VM / PC) | eth0 | *(à compléter)* | *(à compléter)* | Hôte Docker (Mosquitto, Backend, Frontend) |
-| Mosquitto (Docker) | réseau interne | *(à compléter)* | *(à compléter)* | Broker MQTT (port 1883) |
-| Backend (Docker) | réseau interne | *(à compléter)* | *(à compléter)* | API REST + WebSocket (port 3000) |
-| Frontend / Nginx (Docker) | réseau interne | *(à compléter)* | *(à compléter)* | Reverse proxy + front (port 8080) |
-
----
-
 ## 2. Diagramme des flux applicatifs
 
 ### Diagramme
@@ -70,30 +55,6 @@ Dans l’ensemble, l’architecture combine MQTT pour les objets connectés, Soc
 [Frontend] --HTTP POST /api/game/score (JWT)--> [Backend] --> SQLite
 [Frontend] --HTTP GET /api/game/scores--> [Backend] --> SQLite
 ```
-
----
-
-## 3. Schéma électronique
-
-### Schéma
-
-> **À compléter** — Insérez ici le schéma de câblage du Raspberry Pi Pico W (export Fritzing, KiCad ou photo annotée).
->
-> Exemple : `![Schéma électronique](images/schema-electronique.png)`
-
-*(Schéma électronique à ajouter)*
-
-### Description
-
-> **À compléter** — Décrivez le câblage : broches utilisées, composants (bouton, LED, résistances), et leur rôle dans le circuit.
-
-**Câblage connu :**
-
-| Composant | Broche Pico W | Détail |
-|-----------|--------------|--------|
-| Bouton poussoir | GP14 | Pull-up interne activé — LOW quand pressé |
-| LED onboard | LED (interne) | LED intégrée au Pico W, pilotée par MicroPython |
-| Alimentation | VBUS / 3V3 | Alimentation via USB ou batterie |
 
 ---
 
