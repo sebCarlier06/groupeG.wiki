@@ -12,7 +12,7 @@
 
 ## Rôle et responsabilités
 
-> **À compléter** — Décrivez votre rôle dans le projet et vos responsabilités principales.
+> **DEV** — Décrivez votre rôle dans le projet et vos responsabilités principales.
 
 ---
 
