@@ -223,3 +223,162 @@ ip classless
 ip route 0.0.0.0 0.0.0.0 10.0.1.254
 ip http server
 ```
+
+
+CSW-01 LATEST
+
+CSW-01#SH RUN
+Building configuration...
+
+Current configuration : 2703 bytes
+!
+version 12.2
+no service pad
+service timestamps debug uptime
+service timestamps log uptime
+no service password-encryption
+!
+hostname CSW-01
+!
+!
+username admin privilege 15 secret 5 $1$3/ak$Qo943NsBTYMTMzGhFWXRo.
+no aaa new-model
+switch 1 provision ws-c3750g-24ts-1u
+system mtu routing 1500
+ip subnet-zero
+ip routing
+ip domain-name lab.local
+!
+!
+!
+!
+no file verify auto
+spanning-tree mode pvst
+spanning-tree extend system-id
+!
+vlan internal allocation policy ascending
+!
+interface GigabitEthernet1/0/1
+ no switchport
+ ip address 10.0.1.1 255.255.255.0
+!
+interface GigabitEthernet1/0/2
+!
+interface GigabitEthernet1/0/3
+ switchport access vlan 40
+ switchport mode access
+!
+interface GigabitEthernet1/0/4
+!
+interface GigabitEthernet1/0/5
+ switchport access vlan 60
+ switchport mode access
+!
+interface GigabitEthernet1/0/6
+!
+interface GigabitEthernet1/0/7
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+ ip dhcp snooping trust
+!
+interface GigabitEthernet1/0/8
+!
+interface GigabitEthernet1/0/9
+ switchport access vlan 20
+ switchport trunk encapsulation dot1q
+ switchport mode access
+!
+interface GigabitEthernet1/0/10
+!
+interface GigabitEthernet1/0/11
+ description vers server
+ switchport access vlan 20
+ switchport mode access
+!
+interface GigabitEthernet1/0/12
+ switchport access vlan 40
+ switchport mode access
+!
+interface GigabitEthernet1/0/13
+ switchport access vlan 20
+ switchport mode access
+!
+interface GigabitEthernet1/0/14
+!
+interface GigabitEthernet1/0/15
+!
+interface GigabitEthernet1/0/16
+!
+interface GigabitEthernet1/0/17
+ switchport access vlan 30
+ switchport mode access
+!
+interface GigabitEthernet1/0/18
+!
+interface GigabitEthernet1/0/19
+!
+interface GigabitEthernet1/0/20
+!
+interface GigabitEthernet1/0/21
+!
+interface GigabitEthernet1/0/22
+!
+interface GigabitEthernet1/0/23
+!
+interface GigabitEthernet1/0/24
+!
+interface GigabitEthernet1/0/25
+!
+interface GigabitEthernet1/0/26
+!
+interface GigabitEthernet1/0/27
+!
+interface GigabitEthernet1/0/28
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+interface Vlan10
+ ip address 10.0.10.1 255.255.255.0
+!
+interface Vlan20
+ ip address 10.0.20.1 255.255.255.0
+!
+interface Vlan30
+ ip address 10.0.30.1 255.255.255.0
+ ip helper-address 10.0.20.11
+!
+interface Vlan40
+ ip address 10.0.40.1 255.255.255.0
+!
+interface Vlan60
+ ip address 10.0.60.1 255.255.255.0
+!
+router rip
+ network 10.0.0.0
+ no auto-summary
+!
+ip classless
+ip route 0.0.0.0 0.0.0.0 10.0.1.254
+ip http server
+!
+access-list 1 permit 10.0.60.0 0.0.0.255
+!
+control-plane
+!
+!
+line con 0
+line vty 0 4
+ access-class MGM-Telent in
+ exec-timeout 5 0
+ login local
+ transport input telnet
+line vty 5 15
+ access-class MGM-Telent in
+ exec-timeout 5 0
+ login local
+ transport input telnet
+!
+end
+
