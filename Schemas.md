@@ -35,7 +35,7 @@ Le réseau contient : 1 routeur, 2 switchs layer 2, 1 switch layer 3, 2 serveurs
 
 ### Diagramme
 
-<img width="1800" height="800" alt="diagramme flux projet transversal 2t" src="https://github.com/user-attachments/assets/40147954-ef88-4658-a483-ca185cecd0b9" />
+<img width="1921" height="241" alt="graphviz" src="https://github.com/user-attachments/assets/c5e63948-1693-4ba4-b73d-0f344da40ed7" />
 
 
 ### Description
