@@ -5,7 +5,7 @@
 | Champ | Valeur |
 |-------|--------|
 | Prénom | Baptiste |
-| GitHub | @arcade2885 |
+| GitHub | [arcade2885](https://github.com/arcade2885) |
 | Rôle | Reseaux/admin |
 
 ---
