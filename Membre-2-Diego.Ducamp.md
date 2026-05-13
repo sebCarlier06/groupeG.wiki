@@ -20,7 +20,7 @@
 
 ## Contributions techniques
 
-> **À compléter** — Listez les fichiers, modules ou fonctionnalités dont vous étiez responsable.
+> **DEV** — Dossier Backend , Frontend , strucure node_modules et contributions au main .
 
 ### *(Titre de votre partie)*
 
@@ -34,6 +34,4 @@
 
 ---
 
-## Ressources utiles
 
-> **À compléter** — Liens vers la documentation, tutoriels ou outils utilisés dans votre partie.
