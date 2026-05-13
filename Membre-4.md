@@ -4,9 +4,9 @@
 
 | Champ | Valeur |
 |-------|--------|
-| Prénom | *Baptiste* |
-| GitHub | *arcade2885* |
-| Rôle | *Reseau / admin* |
+| Prénom | Baptiste |
+| GitHub | @arcade2885 |
+| Rôle | Reseaux/admin |
 
 ---
 
