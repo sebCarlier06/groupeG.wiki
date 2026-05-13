@@ -14,6 +14,16 @@ Cette page regroupe l'ensemble des schémas techniques du projet. Chaque section
 
 Le réseau contient : 1 routeur, 2 switchs layer 2, 1 switch layer 3, 2 serveurs et un access-point. Un des serveur est connecté directement au routeur tandis que l'autre est connecté à l'un des switch layer 2. Et l'access point est connecté directement au routeur et permet de connecter la raspberry au réseau via wi-fi.
 
+### Plan d'adressage
+
+| Équipement | Interface | Adresse IP | Masque | Rôle |
+|------------|-----------|-----------|--------|------|
+| Raspberry Pi Pico W | WiFi | *(à compléter)* | *(à compléter)* | Client MQTT IoT |
+| Serveur (VM / PC) | eth0 | *(à compléter)* | *(à compléter)* | Hôte Docker (Mosquitto, Backend, Frontend) |
+| Mosquitto (Docker) | réseau interne | *(à compléter)* | *(à compléter)* | Broker MQTT (port 1883) |
+| Backend (Docker) | réseau interne | *(à compléter)* | *(à compléter)* | API REST + WebSocket (port 3000) |
+| Frontend / Nginx (Docker) | réseau interne | *(à compléter)* | *(à compléter)* | Reverse proxy + front (port 8080) |
+
 ## 2. Diagramme des flux applicatifs
 
 ### Diagramme
