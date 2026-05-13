@@ -18,7 +18,7 @@ Je
 
 ## Contributions techniques
 
-J'ai aidé dans le troubleshooting du réseau quand on rencontrait des problèmes et je me suis renseigné sur différentes partie 
+J'ai aidé dans le troubleshooting du réseau quand on rencontrait des problèmes et sur l'implémentation du broker pour le rasbery pi et le backend
 
 ### *(Titre de votre partie)*
 
