@@ -24,7 +24,7 @@
 - [Baptiste (4)](Membre-4)
 - [Denis (5)](Membre-5)
 - [Gaylor LAMAND (6)](Gaylor-LAMAND)
-- [Membre 7](Membre-7)
+- [Membre 7](william)
 - [Membre 8](Membre-8)
 - [Membre 9](Membre-9)
 - [Membre 10](Membre-10)
