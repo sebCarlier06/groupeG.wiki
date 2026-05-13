@@ -16,13 +16,20 @@ Le réseau contient : 1 routeur, 2 switchs layer 2, 1 switch layer 3, 2 serveurs
 
 ### Plan d'adressage
 
-| Équipement | Interface | Adresse IP | Masque | Rôle |
-|------------|-----------|-----------|--------|------|
-| Raspberry Pi Pico W | WiFi | *(à compléter)* | *(à compléter)* | Client MQTT IoT |
-| Serveur (VM / PC) | eth0 | *(à compléter)* | *(à compléter)* | Hôte Docker (Mosquitto, Backend, Frontend) |
-| Mosquitto (Docker) | réseau interne | *(à compléter)* | *(à compléter)* | Broker MQTT (port 1883) |
-| Backend (Docker) | réseau interne | *(à compléter)* | *(à compléter)* | API REST + WebSocket (port 3000) |
-| Frontend / Nginx (Docker) | réseau interne | *(à compléter)* | *(à compléter)* | Reverse proxy + front (port 8080) |
+| Équipement | Interface | Adresse IP |
+|------------|-----------|-----------|
+| Routeur | FastEthernet 0/0| 10.0.100.7| 
+| Routeur | FastEthernet 0/1| 10.0.1.254 (Default gateway) | 
+| Switch layer 3 | vlan 10 (MGM) | 10.0.10.1| 
+| Switch layer 3 | vlan 20 (SERVEUR)| 10.0.20.1| 
+| Switch layer 3 | vlan 30 (PROD)| 10.0.30.1| 
+| Switch layer 3 | vlan 40 (WIRELESS)| 10.0.40.1| 
+| Switch layer 3 | vlan 60 (DMZ)| 10.0.60.1| 
+| Serveur 1| DMZ | 10.0.60.10| 
+| Serveur 2| NS-01| 10.0.20.11| 
+| Serveur 2| Syslog (log-01)| 10.0.20.15|
+| Serveur 2| BH-01| 10.0.20.16| 
+| Serveur 2| NTP-01| 10.0.20.17| 
 
 ## 2. Diagramme des flux applicatifs
 
