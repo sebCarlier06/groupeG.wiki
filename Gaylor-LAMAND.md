@@ -12,7 +12,7 @@
 
 ## Rôle et responsabilités
 
-Je 
+Je devais m'occuper principalement du la partie dev et électronique mais voyant que nous étions assez pour la partie dev, j'ai décidé de me pencher sur le réseau pour alléger la charge de travail de Denis
 
 ---
 
@@ -20,15 +20,15 @@ Je
 
 J'ai beaucoup aidé dans le troubleshooting du réseau quand on rencontrait des problèmes et sur l'implémentation du broker pour le rasbery pi et le backend
 
-### *(Titre de votre partie)*
+Configuration de la Nat
 
-> Description de ce que vous avez développé ou configuré.
 
 ---
 
 ## Notes et difficultés rencontrées
 
-> **À compléter** — Décrivez les difficultés techniques rencontrées et comment elles ont été résolues.
+- Problèmes d’internet
+- Manque de cable
 
 ---
 
