@@ -6,7 +6,7 @@
 |-------|--------|
 | Prénom | *Emilien Henskens* |
 | GitHub | *emilien-hsk* |
-| Rôle | *Hardware & Web* |
+| Rôle | *Electronique & Dev* |
 
 ---
 
