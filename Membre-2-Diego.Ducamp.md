@@ -30,7 +30,7 @@
 
 ## Notes et difficultés rencontrées
 
-> **À compléter** — Décrivez les difficultés techniques rencontrées et comment elles ont été résolues.
+> **DEV** — TroubleShooting elec local, liaison docker . 
 
 ---
 
