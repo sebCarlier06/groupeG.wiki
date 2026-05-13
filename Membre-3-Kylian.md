@@ -30,8 +30,6 @@ Mise en place du système NTP sur ntp-01 et déploiement sur ns-01, bh-01 et log
 
 ## Notes et difficultés rencontrées
 
-> **À compléter** — Décrivez les difficultés techniques rencontrées et comment elles ont été résolues.
-
 Impossible de mettre le bastion en ssh, apprendre proxmox sur le tas.
 
 ## Ressources utiles
